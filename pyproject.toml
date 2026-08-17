@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openai-agents-sdk-captcha-browser-tool-capsolver"
+version = "0.1.0"
+description = "A mock-first browser-tool adapter for openai agents sdk with validated inputs, redacted results, and one bounded continuation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Contributors"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,16 @@
+{
+  "owner": "Conorirish",
+  "slug": "openai-agents-sdk-captcha-browser-tool-capsolver",
+  "title": "How to Add CAPTCHA Handling to an OpenAI Agents SDK Browser Tool with CapSolver",
+  "description": "A mock-first browser-tool adapter for openai agents sdk with validated inputs, redacted results, and one bounded continuation using CapSolver.",
+  "topics": [
+    "openai-agents-sdk",
+    "ai-agent",
+    "browser-tool",
+    "capsolver",
+    "captcha",
+    "python",
+    "authorized-qa"
+  ],
+  "visibility": "public"
+}

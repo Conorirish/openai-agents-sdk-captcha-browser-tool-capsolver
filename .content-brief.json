@@ -1,0 +1,22 @@
+{
+  "content_type": "agent",
+  "keyword": "OpenAI Agents SDK browser tool guide",
+  "keyword_row": 57,
+  "title": "How to Add CAPTCHA Handling to an OpenAI Agents SDK Browser Tool with CapSolver",
+  "slug": "openai-agents-sdk-captcha-browser-tool-capsolver",
+  "framework": "OpenAI Agents SDK",
+  "problem": "OpenAI Agents SDK browser tools need a clear CAPTCHA result contract so the agent receives a bounded status instead of secrets or untrusted page output",
+  "value": "a mock-first browser-tool adapter for OpenAI Agents SDK with validated inputs, redacted results, and one bounded continuation",
+  "topics": [
+    "openai-agents-sdk",
+    "ai-agent",
+    "browser-tool",
+    "capsolver",
+    "captcha",
+    "python",
+    "authorized-qa"
+  ],
+  "problem_statement": "OpenAI Agents SDK browser tools need a clear CAPTCHA result contract so the agent receives a bounded status instead of secrets or untrusted page output",
+  "agent_keyword": "OpenAI Agents SDK browser tool guide",
+  "scenario_keyword": null
+}
